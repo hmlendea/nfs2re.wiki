@@ -44,6 +44,17 @@
 | 8 || MONO || Monolithic Studios
 |}
 
+==Race types==
+
+{| class="wikitable"
+|-
+! Nr. !! Race Type
+|-
+| 0 || Simulation
+|-
+| 1 || Arcade
+|}
+
 =Compression=
 
 ==LZ77 compressed data==
