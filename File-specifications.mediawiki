@@ -1,0 +1,49 @@
+The following information is not certified 100% accurate, and is purely the result of guesswork and experimentation.
+
+==Data Structures and Conventions==
+
+===Numbering Conventions===
+
+====Cars====
+
+{| class="wikitable"
+|-
+! Nr. !! Car
+|-
+| 0 || McLaren F1
+|-
+| 1 || Ferrari F50
+|-
+| 2 || Ford GT90
+|-
+| 3 || Jaguar XJ220
+|-
+| 4 || Lotus GT1
+|-
+| 5 || Lotus Esprit V8
+|-
+| 6 || ItalDesign Cala
+|-
+| 7 || Isdera 112i
+|}
+
+====Tracks====
+
+{| class="wikitable"
+|-
+! Nr. !! Code !! Car
+|-
+| 0 || OVAL || Pioneer Testing Facility
+|-
+| 2 || OZ || Outback
+|-
+| 3 || PAC || Pacific Spirit
+|-
+| 5 || NORT || North Country
+|-
+| 6 || MED || Mediterraneo
+|-
+| 7 || MYST || Mystic Peaks
+|-
+| 8 || MONO || Monolithic Studios
+|}
