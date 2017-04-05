@@ -1,4 +1,4 @@
-'''''FSH''''' is a picture file format that are basically just a SHPI bitmap directory, usually having the 'GIMX' identifier.
+'''''FSH''''' is a picture file format that are basically just a [[SHPI]] bitmap directory, usually having the 'GIMX' identifier.
 
 They consist of various bitmaps and sometimes a palette.
 
