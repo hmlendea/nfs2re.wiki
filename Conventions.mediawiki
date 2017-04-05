@@ -1,10 +1,6 @@
-The following information is not certified 100% accurate, and is purely the result of guesswork and experimentation.
+=Numbering Conventions=
 
-==Data Structures and Conventions==
-
-===Numbering Conventions===
-
-====Cars====
+==Cars==
 
 {| class="wikitable"
 |-
@@ -27,7 +23,7 @@ The following information is not certified 100% accurate, and is purely the resu
 | 7 || Isdera 112i
 |}
 
-====Tracks====
+==Tracks==
 
 {| class="wikitable"
 |-
@@ -47,3 +43,9 @@ The following information is not certified 100% accurate, and is purely the resu
 |-
 | 8 || MONO || Monolithic Studios
 |}
+
+=Compression=
+
+==LZ77 compressed data==
+
+Many files in Need for Speed 2 contain compressed data using various versions of a [[Lempel-Ziv|https://en.wikipedia.org/wiki/LZ77_and_LZ78]] algorithm.
