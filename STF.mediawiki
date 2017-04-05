@@ -1,0 +1,27 @@
+'''''STF''''' is a 527-byte files containing the best times for each track.
+
+They hold 31 entries, each of which is 17 bytes long.
+
+The SSF text files in the same directory are apparently not used at all, they are not updated when new best times are obtained.
+
+=Structure=
+
+* The first entry corresponds to the best lap time
+* The next 10 entries correspond to 2-lap races, sorted by time (ascending)
+* The following 10 entries correspond to 4-lap races
+* The last 10 entries correspond to 8-lap races
+
+==Entry format==
+
+{| class="wikitable"
+|-
+! Offset !! Length !! Interpretation !! Data
+|-
+| 0x00 || 9 || String || Player name
+|-
+| 0x09 || 2 || Number || Car used
+|-
+| 0x0B || 4 || Number || Time (64ths of a second)
+|-
+| 0x0F || 2 || Number || Race type
+|}
