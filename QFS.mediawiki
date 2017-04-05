@@ -1,0 +1,5 @@
+'''''QFS''''' is a compressed version of the [[FSH]] file format, using a [[LZ77|https://en.wikipedia.org/wiki/LZ77_and_LZ78#LZ77]] compression algorithm to reduce the size of files.
+
+The compressed data identifier is usually 0x10.
+
+The expanded data is a plain [[SHPI]] bitmap directory, usually with the "GIMX" identifier, containing various bitmap objects and sometimes a palette.
