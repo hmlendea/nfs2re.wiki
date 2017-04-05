@@ -1,10 +1,8 @@
-'''''STF''''' is a 527-byte files containing the best times for each track.
-
-They hold 31 entries, each of which is 17 bytes long.
-
-The SSF text files in the same directory are apparently not used at all, they are not updated when new best times are obtained.
+The '''''Stats File''''' is a file format used in Need for Speed II that contains the best times for a track.
 
 =Structure=
+
+The length of each STF file is 527 bytes, and holds exactly 31 entries of 17 bytes each.
 
 * The first entry corresponds to the best lap time
 * The next 10 entries correspond to 2-lap races, sorted by time (ascending)
@@ -25,3 +23,7 @@ The SSF text files in the same directory are apparently not used at all, they ar
 |-
 | 0x0F || 2 || Number || Race type
 |}
+
+=SSF=
+
+The SSF text files in the same directory are apparently not used at all, they are not updated when new best times are obtained.
