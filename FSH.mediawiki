@@ -1,0 +1,6 @@
+'''''FSH''''' is a picture file format that are basically just a SHPI bitmap directory, usually having the 'GIMX' identifier.
+
+They consist of various bitmaps and sometimes a palette.
+
+==History==
+FSH used to be EA's favorite picture file format in Need for Speed 1, but as pictures became larger and computers became faster, it got progressively replaced by compressed QFS files.
