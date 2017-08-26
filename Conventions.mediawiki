@@ -60,7 +60,9 @@
 |-
 | 0 || Simulation
 |-
-| 1 || Arcade
+| 1 || Wild
+|-
+| 2 || Arcade
 |}
 
 =Compression=
