@@ -10,17 +10,25 @@
 |-
 | 1 || Ferrari F50
 |-
-| 2 || Ford GT90
+| 2 || (?) Ferrari 355 F1
 |-
-| 3 || Jaguar XJ220
+| 3 || Ford GT90
 |-
-| 4 || Lotus GT1
+| 4 || Ford Indigo
 |-
-| 5 || Lotus Esprit V8
+| 5 || (?)Ford Mach III
 |-
-| 6 || ItalDesign Cala
+| 6 || Jaguar XJ220
 |-
-| 7 || Isdera 112i
+| 7 || Lotus GT1
+|-
+| 8 || Lotus Esprit V8
+|-
+| 9 || Nazca C2
+|-
+| 10 || (?) Italdesign Cala
+|-
+| 11 || Isdera 112i
 |}
 
 ==Tracks==
